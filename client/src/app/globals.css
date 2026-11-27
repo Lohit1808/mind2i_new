@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default spacing */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Body */
+body {
+  background: #ffffff;
+  color: #1f2937;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Images */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Lists */
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Buttons */
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Form Elements */
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Selection */
+::selection {
+  background: #0ea5e9;
+  color: #ffffff;
+}
+/* :root {
+  --gray: #f8fafc;
+  --border: #e5e7eb;
+  --navy: #0f172a;
+  --blue: #2563eb;
+  --green-dark: #15803d;
+  --muted: #6b7280;
+  --text: #374151;
+} */
+ :root {
+  --bg: #070d1a;
+  --card: #0d1524;
+  --text: #f4f1eb;
+  --sub: #9ba7ba;
+  --muted: #6f7b8f;
+  --border: rgba(255, 255, 255, 0.1);
+
+  --teal: #00c9a7;
+  --amber: #f6a623;
+
+  --FD: "Inter", sans-serif;
+  --FM: "JetBrains Mono", monospace;
+}
+@keyframes code-drift {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-28px);
+  }
+}
+
+.animate-code-drift {
+  animation: code-drift 18s ease-in-out infinite alternate;
+}
+
+
+.react-tel-input .flag-dropdown {
+  display: flex;
+  align-items: center;
+}
+
+.react-tel-input .selected-flag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px !important;
+}
+
+.react-tel-input .selected-flag .arrow {
+  top: 50% !important;
+  transform: translateY(-50%);
+}
+
+/* course page */
+.course-page {
+  
+  --bg: #0A192F;        
+  --card: #112240;      
+
+  --text: #E6F1FF;     
+  --sub: #8892B0;       
+  --muted: #495670;     
+
+  --border: rgba(100, 255, 218, 0.12);
+
+  --teal: #64FFDA;      
+  --amber: #FFD166;     
+
+  background: var(--bg);
+  color: var(--text);
+}
+

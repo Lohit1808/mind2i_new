@@ -1,0 +1,1280 @@
+about style
+
+
+/* =========================================================
+   ABOUT PAGE
+   ========================================================= */
+
+.about-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   COMMON CONTAINER
+   Matches your Navbar content boundary
+   ========================================================= */
+
+.about-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 35px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+   ========================================================= */
+
+.about-intro {
+  width: 100%;
+  background: #f8fafc;
+
+  padding: 105px 0 95px;
+}
+
+.about-intro-content {
+  max-width: 900px;
+}
+
+.about-small-title {
+  display: inline-block;
+
+  color: #2563eb;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  margin-bottom: 22px;
+}
+
+.about-intro h1 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 52px;
+  line-height: 1.2;
+
+  font-weight: 700;
+}
+
+.about-intro p {
+  max-width: 720px;
+
+  margin: 28px 0 0;
+
+  color: #64748b;
+
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   VISION / MISSION
+   ========================================================= */
+
+.about-feature-section {
+  width: 100%;
+
+  padding: 90px 0;
+
+  background: #ffffff;
+}
+
+.about-feature-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  gap: 75px;
+
+  align-items: center;
+}
+
+.about-feature-grid.reverse {
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+}
+
+
+/* =========================================================
+   FEATURE IMAGE
+   ========================================================= */
+
+.about-feature-image {
+  width: 100%;
+  min-width: 0;
+
+  height: 430px;
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eff6ff,
+      #dbeafe
+    );
+
+  box-shadow:
+    0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.about-image-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe,
+      #eff6ff
+    );
+
+  color: #2563eb;
+
+  font-size: 34px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FEATURE CONTENT
+   ========================================================= */
+
+.about-feature-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-feature-content h2 {
+  position: relative;
+
+  margin: 0 0 25px;
+
+  padding-left: 20px;
+
+  color: #0f172a;
+
+  font-size: 42px;
+
+  line-height: 1.25;
+
+  font-weight: 700;
+}
+
+.about-feature-content h2::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 5px;
+
+  width: 5px;
+  height: 45px;
+
+  border-radius: 5px;
+
+  background: #2563eb;
+}
+
+.about-feature-content p {
+  margin: 0 0 25px;
+
+  color: #64748b;
+
+  font-size: 17px;
+
+  line-height: 1.9;
+}
+
+.about-feature-content ul {
+  margin: 0;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.about-feature-content li {
+  position: relative;
+
+  padding-left: 30px;
+
+  margin-bottom: 17px;
+
+  color: #475569;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+.about-feature-content li::before {
+  content: "✓";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 21px;
+  height: 21px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #dbeafe;
+
+  color: #2563eb;
+
+  border-radius: 50%;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MISSION BACKGROUND
+   ========================================================= */
+
+.about-mission-section {
+  background: #f8fafc;
+}
+
+
+/* =========================================================
+   CORE TEAM
+   ========================================================= */
+
+.about-team-section {
+  width: 100%;
+
+  padding: 95px 0;
+
+  background: #ffffff;
+}
+
+.about-section-title {
+  max-width: 780px;
+
+  margin: 0 auto 55px;
+
+  text-align: center;
+}
+
+.about-section-title h2 {
+  margin: 0 0 18px;
+
+  color: #0f172a;
+
+  font-size: 42px;
+
+  line-height: 1.3;
+
+  font-weight: 700;
+}
+
+.about-section-title p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   TEAM GRID
+   ========================================================= */
+
+.about-team-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 30px;
+}
+
+.about-team-card {
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 18px;
+
+  padding: 32px 28px;
+
+  text-align: center;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-team-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+
+/* =========================================================
+   TEAM IMAGE
+   ========================================================= */
+
+.about-team-image {
+  width: 145px;
+  height: 145px;
+
+  margin: 0 auto 25px;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  background: #eff6ff;
+}
+
+.team-image-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe,
+      #eff6ff
+    );
+
+  color: #2563eb;
+
+  font-size: 22px;
+
+  font-weight: 700;
+}
+
+.about-team-card h3 {
+  margin: 0 0 7px;
+
+  color: #0f172a;
+
+  font-size: 21px;
+
+  font-weight: 700;
+}
+
+.about-team-card h4 {
+  margin: 0 0 18px;
+
+  color: #2563eb;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.about-team-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   PLACEMENT HIGHLIGHTS
+   ========================================================= */
+
+.about-placement-section {
+  width: 100%;
+
+  padding: 90px 0;
+
+  background: #f8fafc;
+}
+
+.about-stats-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 25px;
+}
+
+.about-stat {
+  background: #ffffff;
+}
+
+/* =====================================================
+   ABOUT PAGE — BOTTOM CTA
+===================================================== */
+
+.about-bottom-cta {
+  position: relative;
+  padding: 90px 24px;
+  overflow: hidden;
+  background: #f8fbff;
+}
+
+/* Main CTA card */
+.about-bottom-content {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 80px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  border-radius: 28px;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(59, 130, 246, 0.35),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #071a52 0%,
+      #0d2b7a 45%,
+      #1457c7 100%
+    );
+
+  box-shadow:
+    0 25px 60px rgba(15, 58, 130, 0.22);
+}
+
+/* Decorative glow */
+.about-bottom-content::before {
+  content: "";
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  left: -120px;
+  bottom: -180px;
+
+  border-radius: 50%;
+
+  background: rgba(56, 189, 248, 0.18);
+
+  filter: blur(10px);
+}
+
+/* Decorative circle */
+.about-bottom-content::after {
+  content: "";
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  right: -70px;
+  top: -70px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+
+/* CTA heading */
+.about-bottom-content h2 {
+  position: relative;
+  z-index: 2;
+
+  max-width: 750px;
+  margin: 0 0 18px;
+
+  color: #ffffff;
+
+  font-size: 42px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+
+/* CTA paragraph */
+.about-bottom-content p {
+  position: relative;
+  z-index: 2;
+
+  max-width: 650px;
+  margin: 0 0 32px;
+
+  color: rgba(255, 255, 255, 0.82);
+
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+
+/* CTA button */
+.about-bottom-button {
+  position: relative;
+  z-index: 3;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 155px;
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  background: #ffffff;
+  color: #1457c7;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+
+/* Button hover */
+.about-bottom-button:hover {
+  transform: translateY(-3px);
+
+  background: #38bdf8;
+  color: #ffffff;
+
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =====================================================
+   CTA — TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .about-bottom-cta {
+    padding: 70px 20px;
+  }
+
+  .about-bottom-content {
+    padding: 60px 45px;
+  }
+
+  .about-bottom-content h2 {
+    font-size: 36px;
+  }
+
+}
+
+
+/* =====================================================
+   CTA — MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .about-bottom-cta {
+    padding: 50px 16px;
+  }
+
+  .about-bottom-content {
+    padding: 48px 24px;
+    border-radius: 22px;
+  }
+
+  .about-bottom-content h2 {
+    font-size: 29px;
+    line-height: 1.2;
+    letter-spacing: -0.4px;
+  }
+
+  .about-bottom-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 26px;
+  }
+
+  .about-bottom-button {
+    width: 100%;
+    max-width: 190px;
+    padding: 13px 24px;
+  }
+
+}
+
+/* =========================================================
+   OUR STORY
+   ========================================================= */
+
+.about-story-section {
+  width: 100%;
+  padding: 95px 0;
+  background: #ffffff;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  gap: 75px;
+  align-items: center;
+}
+
+.about-story-image {
+  width: 100%;
+  height: 420px;
+
+  border-radius: 22px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eff6ff,
+      #dbeafe
+    );
+
+  box-shadow:
+    0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.about-story-image .about-image-placeholder {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe,
+      #eff6ff
+    );
+
+  color: #2563eb;
+
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.about-story-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-story-content h3 {
+  margin: 0 0 22px;
+
+  color: #0f172a;
+
+  font-size: 32px;
+  line-height: 1.3;
+
+  font-weight: 700;
+}
+
+.about-story-content p {
+  margin: 0 0 20px;
+
+  color: #64748b;
+
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.about-story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   OUR JOURNEY — VERTICAL TIMELINE
+   ========================================================= */
+
+.about-journey-section {
+  width: 100%;
+  padding: 95px 0;
+  background: #f8fafc;
+}
+
+.about-journey-grid {
+  position: relative;
+
+  max-width: 900px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Vertical center line */
+
+.about-journey-grid::before {
+  content: "";
+
+  position: absolute;
+
+  top: 10px;
+  bottom: 10px;
+
+  left: 50%;
+
+  width: 2px;
+
+  background: #dbeafe;
+
+  transform: translateX(-50%);
+}
+
+
+/* Individual timeline item */
+
+.about-journey-card {
+  position: relative;
+
+  width: 50%;
+
+  padding: 0 45px 65px;
+
+  box-sizing: border-box;
+
+  background: transparent;
+
+  border: none;
+  border-radius: 0;
+
+  box-shadow: none;
+
+  transition: none;
+}
+
+
+/* Alternate left / right */
+
+.about-journey-card:nth-child(odd) {
+  align-self: flex-start;
+
+  text-align: right;
+}
+
+.about-journey-card:nth-child(even) {
+  align-self: flex-end;
+
+  text-align: left;
+}
+
+
+/* Timeline dot */
+
+.about-journey-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 5px;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+
+  background: #2563eb;
+
+  border: 4px solid #ffffff;
+
+  box-shadow:
+    0 0 0 2px #bfdbfe;
+
+  z-index: 2;
+}
+
+
+/* Position dots */
+
+.about-journey-card:nth-child(odd)::before {
+  right: -8px;
+}
+
+.about-journey-card:nth-child(even)::before {
+  left: -8px;
+}
+
+
+/* Year */
+
+.about-journey-year {
+  display: inline-block;
+
+  margin-bottom: 12px;
+
+  color: #2563eb;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+
+/* Heading */
+
+.about-journey-card h3 {
+  margin: 0 0 12px;
+
+  color: #0f172a;
+
+  font-size: 25px;
+
+  line-height: 1.4;
+
+  font-weight: 700;
+}
+
+
+/* Description */
+
+.about-journey-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* Subtle hover */
+
+.about-journey-card:hover {
+  transform: none;
+
+  border-color: transparent;
+
+  box-shadow: none;
+}
+
+.about-journey-card:hover h3 {
+  color: #2563eb;
+
+  transition: color 0.25s ease;
+}
+
+
+/* =========================================================
+   JOURNEY — TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .about-journey-grid {
+    max-width: 760px;
+  }
+
+  .about-journey-card {
+    padding-left: 35px;
+    padding-right: 35px;
+    padding-bottom: 55px;
+  }
+
+  .about-journey-card h3 {
+    font-size: 22px;
+  }
+
+  .about-journey-card p {
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   JOURNEY — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .about-journey-section {
+    padding: 65px 0;
+  }
+
+  .about-journey-grid {
+    width: 100%;
+    padding-left: 35px;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Move vertical line to left */
+
+  .about-journey-grid::before {
+    left: 9px;
+
+    transform: none;
+  }
+
+
+  /* All cards become left aligned */
+
+  .about-journey-card,
+  .about-journey-card:nth-child(odd),
+  .about-journey-card:nth-child(even) {
+    width: 100%;
+
+    align-self: stretch;
+
+    padding:
+      0 10px 45px 30px;
+
+    text-align: left;
+  }
+
+
+  /* Mobile dots */
+
+  .about-journey-card::before,
+  .about-journey-card:nth-child(odd)::before,
+  .about-journey-card:nth-child(even)::before {
+    left: -34px;
+    right: auto;
+
+    width: 14px;
+    height: 14px;
+  }
+
+
+  .about-journey-year {
+    font-size: 14px;
+  }
+
+  .about-journey-card h3 {
+    font-size: 21px;
+  }
+
+  .about-journey-card p {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+}
+
+/* =========================================================
+   THE MIND2I DIFFERENCE
+   ========================================================= */
+
+.about-difference-section {
+  width: 100%;
+  padding: 95px 0;
+
+  background: #ffffff;
+}
+
+.about-difference-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 25px;
+}
+
+.about-difference-card {
+  position: relative;
+
+  padding: 35px 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.05);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.about-difference-card:hover {
+  transform: translateY(-7px);
+
+  border-color: #bfdbfe;
+
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.10);
+}
+
+.about-difference-number {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  margin-bottom: 22px;
+
+  border-radius: 50%;
+
+  background: #dbeafe;
+  color: #2563eb;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.about-difference-card h3 {
+  margin: 0 0 14px;
+
+  color: #0f172a;
+
+  font-size: 21px;
+  line-height: 1.4;
+
+  font-weight: 700;
+}
+
+.about-difference-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   TECHNOLOGIES & SKILLS
+   ========================================================= */
+
+.about-technologies-section {
+  width: 100%;
+  padding: 95px 0;
+
+  background: #f8fafc;
+}
+
+.about-technologies-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.about-technology {
+  padding: 20px 24px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+
+  color: #334155;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  text-align: center;
+
+  box-shadow:
+    0 6px 20px rgba(15, 23, 42, 0.04);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    color 0.25s ease;
+}
+
+.about-technology:hover {
+  transform: translateY(-4px);
+
+  border-color: #93c5fd;
+
+  color: #2563eb;
+
+  box-shadow:
+    0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================================
+   NEW SECTIONS — TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .about-story-section,
+  .about-journey-section,
+  .about-difference-section,
+  .about-technologies-section {
+    padding: 75px 0;
+  }
+
+  .about-story-grid {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 45px;
+  }
+
+  .about-story-image {
+    height: 360px;
+  }
+
+  .about-journey-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .about-difference-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .about-technologies-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* =========================================================
+   NEW SECTIONS — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .about-story-section,
+  .about-journey-section,
+  .about-difference-section,
+  .about-technologies-section {
+    padding: 60px 0;
+  }
+
+  .about-story-grid {
+    gap: 30px;
+  }
+
+  .about-story-image {
+    height: 280px;
+    border-radius: 18px;
+  }
+
+  .about-story-image .about-image-placeholder {
+    font-size: 28px;
+  }
+
+  .about-story-content h3 {
+    font-size: 26px;
+  }
+
+  .about-story-content p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .about-journey-grid {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .about-difference-grid {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .about-technologies-grid {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 14px;
+  }
+
+  .about-journey-card,
+  .about-difference-card {
+    padding: 28px 24px;
+  }
+
+  .about-technology {
+    padding: 17px 20px;
+    font-size: 15px;
+  }
+}

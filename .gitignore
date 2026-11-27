@@ -1,0 +1,40 @@
+####################################
+# Python / Django
+####################################
+server/venv/
+server/__pycache__/
+server/**/*.pyc
+server/db.sqlite3
+server/media/
+server/staticfiles/
+server/.env
+server/.pytest_cache/
+server/.mypy_cache/
+
+####################################
+# Next.js / React
+####################################
+client/node_modules/
+client/.next/
+client/out/
+client/.env
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+####################################
+# IDE
+####################################
+.vscode/
+.idea/
+
+####################################
+# OS
+####################################
+.DS_Store
+Thumbs.db
+
+####################################
+# Logs
+####################################
+*.log
